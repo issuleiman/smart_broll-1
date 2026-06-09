@@ -1,0 +1,6 @@
+{
+  "name": "Smart B-Roll Editor",
+  "description": "A clean, modern web-based video editor for precisely overlaying B-roll footage over an A-roll video, with multi-file support and auto-chunking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
